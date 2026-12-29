@@ -1,11 +1,82 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>发财投资空间</title>
-<style>body{margin:0;font-family:-apple-system,"PingFang SC",sans-serif;background:#0d1117;color:#e6edf3;padding:24px}h1{font-size:28px}.card{background:#161b22;border:1px solid #30363d;border-radius:16px;padding:20px;margin:16px 0}.big{font-size:40px;font-weight:700}.red{color:#f85149}.green{color:#3fb950}table{width:100%;border-collapse:collapse}td{padding:8px 0;border-bottom:1px solid #21262d}.muted{color:#8b949e}</style></head>
-<body><h1>发财投资空间</h1><p class="muted">100万模拟投资 · 20年 · 2026-12-29 更新</p>
-<div class="card"><div class="muted">总资产</div><div class="big">¥994,886</div><p class="red">净盈亏 -5,114 元（-0.51%）</p><p>持仓 584,195 元 · 现金 410,691 元（41.3% 生息中）</p><p><span class="green">● 绿档</span> 正常定投再平衡 · 下次定投 2027-01-04</p></div>
-<div class="card"><h2>目标配置</h2><table>
-<tr><td>标普500</td><td>24%</td></tr><tr><td>沪深300</td><td>19%</td></tr><tr><td>黄金</td><td>14%</td></tr><tr><td>现金</td><td>10%</td></tr><tr><td>国债</td><td>9%</td></tr><tr><td>纳指100</td><td>8%</td></tr><tr><td>全球除中美 VEA</td><td>5%</td></tr><tr><td>创业板</td><td>4%</td></tr><tr><td>物流REIT</td><td>4%</td></tr><tr><td>比特币 IBIT</td><td>3%</td></tr></table></div>
-<div class="card"><h2>2026-12-29 日报</h2><p>不操作，维持绿档。古巴空袭无报复、芯片法案预计1月1日成法但中国反制未落地，价格反应温和（标普-0.16%、VIX约15.5、10年美债5.04%未破5.3%转黄线），各仓低配是首期六成计划内状态。定投前还有12月31日FOMC纪要和中国PMI两个验证点。</p></div>
-<div class="card"><h2>规则</h2><p>风险三档：绿正常 / 黄暂停定投 / 红减权益三成。单资产跌超20%必须审查因果。美元敞口当前33.7%，滑道上限35%→20%。20年年化7%标尺，终值约387万。</p></div>
-</body></html>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0a0e14;color:#e6edf3;padding-bottom:76px}
+header{padding:20px 18px 8px}h1{font-size:24px;margin:0}.sub{color:#8b949e;font-size:13px;margin-top:4px}
+main{padding:10px 14px}.card{background:linear-gradient(145deg,#161b22,#11161d);border:1px solid #262d38;border-radius:18px;padding:18px;margin:12px 0}
+.label{color:#8b949e;font-size:13px}.big{font-size:42px;font-weight:800;letter-spacing:-1px;margin:4px 0}
+.red{color:#f85149}.green{color:#3fb950}.gold{color:#d4a017}.muted{color:#8b949e}
+.row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #1e242e;font-size:15px}
+.row:last-child{border-bottom:none}
+.bar{height:8px;background:#21262d;border-radius:99px;overflow:hidden;margin:6px 0 2px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#d4a017,#f0c040);border-radius:99px}
+.badge{display:inline-block;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:600}
+.b-green{background:#12351f;color:#3fb950}.b-yellow{background:#3a2f10;color:#d4a017}.b-red{background:#3d1518;color:#f85149}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.grid .card{margin:0;padding:14px}.num{font-size:20px;font-weight:700;margin-top:4px}
+h2{font-size:17px;margin:2px 0 10px}p{line-height:1.7;font-size:15px}
+nav{position:fixed;bottom:0;left:0;right:0;background:rgba(13,17,23,.96);border-top:1px solid #262d38;display:flex;backdrop-filter:blur(8px)}
+nav button{flex:1;background:none;border:none;color:#8b949e;font-size:14px;padding:14px 0 18px;cursor:pointer}
+nav button.on{color:#f0c040;font-weight:700}
+.page{display:none}.page.on{display:block}
+</style></head><body>
+<header><h1>发财投资空间</h1><div class="sub">100万模拟投资 · 20年 · 更新于 2026-12-29</div></header>
+<main>
+<section class="page on" id="p-overview">
+<div class="card"><div class="label">总资产</div><div class="big">¥994,886</div>
+<div class="red">净盈亏 -5,114 元（-0.51%）· 已扣手续费 244.57 元</div>
+<div style="margin-top:10px"><span class="badge b-green">● 绿档 · 正常定投再平衡</span></div>
+<div class="row"><span class="muted">初始本金</span><span>1,000,000 元</span></div>
+<div class="row"><span class="muted">持仓市值</span><span>584,195 元（58.7%）</span></div>
+<div class="row"><span class="muted">现金储备</span><span>410,691 元（41.3% · 生息中）</span></div>
+<div class="row"><span class="muted">下次定投</span><span>2027-01-04</span></div></div>
+<div class="grid">
+<div class="card"><div class="label">美元敞口</div><div class="num">33.7% <span class="muted" style="font-size:13px">/ 上限35%</span></div></div>
+<div class="card"><div class="label">20年标尺终值</div><div class="num">≈387万</div><div class="muted" style="font-size:12px">年化7%</div></div>
+<div class="card"><div class="label">加权年管理费率</div><div class="num">≈0.53%</div></div>
+<div class="card"><div class="label">结构</div><div class="num" style="font-size:15px;line-height:1.6">权益60 · 固收现金19<br>黄金另类21</div></div>
+</div>
+<div class="card"><h2>目标配置</h2><div id="alloc"></div></div>
+<div class="card"><h2>最新日报摘要</h2><p>2026-12-29：不操作，维持绿档。价格反应温和，各仓低配是首期六成计划内状态，定投前还有12月31日FOMC纪要和中国PMI两个验证点。</p></div>
+</section>
+<section class="page" id="p-holdings">
+<div class="card"><h2>11 只标的清单</h2><div class="muted" style="font-size:13px">加权年管理费率 ≈0.53%，管理费含在净值不重复扣</div><div id="holdings" style="margin-top:8px"></div></div>
+</section>
+<section class="page" id="p-daily">
+<div class="card"><h2>2026-12-29 · 不操作，维持绿档</h2>
+<p>总资产 994,886 元，净盈亏 -5,114 元（-0.51%，扣费后），持仓 584,195 元，现金 410,691 元（41.3%，生息中）。</p>
+<p>因果：古巴空袭无报复、芯片法案预计1月1日成法但中国反制未落地，12月28日价格反应温和（标普-0.16%、VIX约15.5、10年美债5.04%未破5.3%转黄线、钱只去高息美元），各仓低配是首期六成计划内状态。</p>
+<p>明日关注：12月31日FOMC纪要、中国PMI；下次定投2027-01-04。</p></div>
+<div class="card"><h2>2026-12-28 · 不调仓，维持绿档</h2>
+<p>总资产 1,000,166 元（+166元，扣费后），现金411,019元生息中、持仓589,147元。美联储12月加息至4.00%–4.25%，紧缩已计入首期只投六成的计划，周末无新增恶化。</p></div>
+<div class="card"><h2>2026-12-27 · 建仓日</h2>
+<p>100万模拟本金、20年、不限品种。首期建仓约59万，目标配置定版，现金生息（货币ETF+美元短债），规则体系建立：风险三档、硬抗禁令、再平衡分档、美元敞口滑道、拥挤度与纸实脱钩监测。</p></div>
+</section>
+<section class="page" id="p-rules">
+<div class="card"><h2>短期风险三档</h2>
+<p><span class="badge b-green">绿档</span> 正常定投再平衡（当前）</p>
+<p><span class="badge b-yellow">黄档</span> 单个变量恶化：暂停定投，现金生息等待，不减仓</p>
+<p><span class="badge b-red">红档</span> 多变量共振：减权益三成转短债黄金，恢复再分批补回</p></div>
+<div class="card"><h2>核心纪律</h2>
+<p>· 硬抗禁令：单资产跌超20%必须重新审查因果，原因变了就卖</p>
+<p>· 再平衡分档：低波动±2个百分点，中波动±5个百分点，高波动相对偏离20%</p>
+<p>· 美元敞口滑道：当前33.7%，上限第0-5年35% → 第20年20%</p>
+<p>· 行为纪律：主动调仓单日≤总资产5%，每月≤8笔；改配置先写五段因果提案，等满24小时</p>
+<p>· 每次操作说明因果：源头、传导长短、稳定性突变点、仓位风险、改主意条件</p>
+<p>· 数据严谨：权威来源、标日期，查不到标待接入，绝不编造</p></div>
+<div class="card"><h2>长期框架</h2>
+<p>核心79% / 卫星11% / 现金10%。20年年化7%标尺，终值约387万元。货币地位三阶段推演：5年美元稳固但漏气、5-10年关键窗口、10-20年多极货币。九信号三层监测美元衰退。</p></div>
+</section>
+</main>
+<nav>
+<button class="on" onclick="go('overview',this)">总览</button>
+<button onclick="go('holdings',this)">持仓</button>
+<button onclick="go('daily',this)">日报</button>
+<button onclick="go('rules',this)">规则</button>
+</nav>
+<script>
+const alloc=[["标普500",24],["沪深300",19],["黄金",14],["现金",10],["国债",9],["纳指100",8],["全球除中美 VEA",5],["创业板",4],["物流REIT",4],["比特币 IBIT",3]];
+document.getElementById('alloc').innerHTML=alloc.map(a=>`<div class="row" style="border:none;padding:6px 0 0"><span>${a[0]}</span><span class="gold">${a[1]}%</span></div><div class="bar"><i style="width:${a[1]/24*100}%"></i></div>`).join('');
+const hold=[["标普500 ETF","24%","0.80%"],["沪深300 ETF","19%","0.20%"],["黄金 ETF","14%","0.60%"],["纳指100 ETF","8%","1.00%"],["国债 ETF","9%","0.20%"],["全球除中美 VEA","5%","0.03%"],["创业板 ETF","4%","0.20%"],["物流 REIT","4%","约1.15%"],["比特币 IBIT","3%","0.25%"],["货币ETF 华宝添益","现金生息","免佣"],["美元短债 SGOV","现金生息","—"]];
+document.getElementById('holdings').innerHTML=hold.map(h=>`<div class="row"><span>${h[0]}</span><span class="muted">目标 ${h[1]} · 费率 ${h[2]}</span></div>`).join('');
+function go(id,btn){document.querySelectorAll('.page').forEach(p=>p.classList.remove('on'));document.getElementById('p-'+id).classList.add('on');document.querySelectorAll('nav button').forEach(b=>b.classList.remove('on'));btn.classList.add('on');window.scrollTo(0,0)}
+</script></body></html>
