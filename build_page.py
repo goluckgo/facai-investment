@@ -23,12 +23,12 @@ for x in d['holdings'] + d['cashVehicles']:
     pnl = x.get('pnl', 0); pp = x.get('pnlPct', 0)
     tgt = f"{x['weightPct']:.1f}%/{x['targetPct']:.0f}%" if 'targetPct' in x else '现金'
     cur = '$' if x.get('currency') == 'USD' else '¥'
-    hold += f"""<div class="card" style="padding:14px 16px">
+    hold += f"""<div class="card hold" data-symbol="{esc(x.get('symbol',''))}" data-shares="{x.get('shares',0)}" data-mv="{x['marketValue']}" style="padding:14px 16px">
 <div class="row" style="border:none;padding:0"><b>{esc(x['name'])}</b><span class="gold" style="white-space:nowrap">{esc(x.get('symbol',''))}</span></div>
 <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px 6px;margin-top:12px;white-space:nowrap">
 <div><div class="label">份额</div><div class="num" style="font-size:16px">{x.get('shares',0):,}</div></div>
-<div><div class="label">市值</div><div class="num" style="font-size:16px">¥{m(x['marketValue'])}</div></div>
-<div><div class="label">成本/现价</div><div class="num" style="font-size:13px">{cur}{x['costPrice']:.2f}/{x.get('price',0):.2f}</div></div>
+<div><div class="label">市值</div><div class="num mv" style="font-size:16px">¥{m(x['marketValue'])}</div></div>
+<div><div class="label">成本/现价</div><div class="num" style="font-size:13px">{cur}{x['costPrice']:.2f}/<span class="px">{x.get('price',0):.2f}</span></div></div>
 <div><div class="label">盈亏</div><div class="num {cls(pnl)}" style="font-size:13px">{s(pnl)} {pp:+.1f}%</div></div>
 <div><div class="label">占比/目标</div><div class="num" style="font-size:16px">{tgt}</div></div>
 <div><div class="label">费率·日涨跌</div><div class="num" style="font-size:13px">{x.get('expenseRatioPct','—')}% <span class="{cls(x.get('changePercent',0))}">{x.get('changePercent',0):+.1f}%</span></div></div>
@@ -147,7 +147,7 @@ nav button i{{display:block;font-style:normal;font-size:18px;line-height:1.2}}
 nav button.on{{color:#fff;background:linear-gradient(150deg,#24365e,#1b2a4a);font-weight:700;box-shadow:0 4px 14px rgba(27,42,74,.35)}}
 .page{{display:none}}.page.on{{display:block}}
 </style></head><body>
-<header><h1>发财投资空间</h1><div class="sub">100万模拟 · 20年 · 更新于 {esc(d.get('todayDate',''))} · <span style="color:#0a7d33;font-weight:600">● 绿档运行中</span></div></header><main>
+<header><h1>发财投资空间</h1><div style="text-align:center;margin:8px 0"><button id="refreshBtn" onclick="refreshQuotes()" style="padding:8px 22px;border:none;border-radius:99px;background:#24365e;color:#fff;font-size:15px;font-weight:700">刷新行情</button><div id="refreshNote" class="muted" style="font-size:12px;margin-top:6px"></div></div><div class="sub">100万模拟 · 20年 · 更新于 {esc(d.get('todayDate',''))} · <span style="color:#0a7d33;font-weight:600">● 绿档运行中</span></div></header><main>
 <section class="page on" id="p-overview">
 <div class="card hero"><div class="label">总资产 TOTAL ASSETS</div><div class="big">¥{m(d['total'])}</div>
 <div class="{cls(d['pnl'])}">净盈亏 {s(d['pnl'])} 元（{d['pnlPct']:+.2f}%）· 累计手续费 {d['cumulativeFees']:.2f} 元</div>
@@ -183,6 +183,35 @@ nav button.on{{color:#fff;background:linear-gradient(150deg,#24365e,#1b2a4a);fon
 </section></main>
 <nav><button class="on" onclick="go('overview',this)"><i>◉</i>总览</button><button onclick="go('holdings',this)"><i>▦</i>持仓</button><button onclick="go('daily',this)"><i>☰</i>日报</button><button onclick="go('log',this)"><i>✎</i>日志</button><button onclick="go('rules',this)"><i>⚖</i>规则</button></nav>
 <script>function go(id,b){{document.querySelectorAll('.page').forEach(p=>p.classList.remove('on'));document.getElementById('p-'+id).classList.add('on');document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));b.classList.add('on');scrollTo(0,0)}}</script>
+
+<script>
+async function refreshQuotes(){{
+ const btn=document.getElementById('refreshBtn'),note=document.getElementById('refreshNote');
+ btn.textContent='刷新中…';btn.disabled=true;
+ const map={{'513500.SS':'1.513500','510300.SS':'1.510300','518800.SS':'1.518800','159941.SZ':'0.159941','511010.SS':'1.511010','159915.SZ':'0.159915','508056.SS':'1.508056','511990.SS':'1.511990'}};
+ try{{
+  const secids=Object.values(map).join(',');
+  const r=await fetch('https://push2.eastmoney.com/api/qt/ulist.np/get?fltt=2&secids='+secids+'&fields=f12,f2,f3');
+  const j=await r.json();const diff=(j.data&&j.data.diff)||[];
+  const byCode={{}};diff.forEach(x=>byCode[x.f12]=x);
+  let delta=0,updated=0;
+  document.querySelectorAll('.hold').forEach(card=>{{
+   const sym=card.dataset.symbol;const sec=map[sym];if(!sec)return;
+   const code=sec.split('.')[1];const q=byCode[code];if(!q||!q.f2)return;
+   const shares=parseFloat(card.dataset.shares),oldMv=parseFloat(card.dataset.mv);
+   const newMv=shares*q.f2;delta+=newMv-oldMv;updated++;
+   card.querySelector('.px').textContent=q.f2.toFixed(2);
+   card.querySelector('.mv').textContent='¥'+Math.round(newMv).toLocaleString();
+   card.dataset.mv=newMv;
+  }});
+  const big=document.querySelector('.big');
+  const cur=parseFloat(big.textContent.replace(/[^0-9.]/g,''));
+  big.textContent='¥'+Math.round(cur+delta).toLocaleString();
+  note.textContent='已刷新 '+updated+' 只A股ETF · '+new Date().toLocaleTimeString('zh-CN')+'（美股VEA/IBIT/SGOV为日报价）';
+ }}catch(e){{note.textContent='行情接口没连上，稍后再试';}}
+ btn.textContent='刷新行情';btn.disabled=false;
+}}
+</script>
 </body></html>"""
 open('/home/hatch/workspace/facai-github/index.html', 'w').write(page)
 print('ok', len(page))
