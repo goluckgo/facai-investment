@@ -1,9 +1,9 @@
 {
   "data": {
-    "cash": 410571.45539868047,
-    "cashDeviationPct": 31.262087980604285,
-    "cashEstAnnualIncome": 7423.3934669592,
-    "cashEstYieldPct": 1.8080637047090389,
+    "cash": 410491.04721468047,
+    "cashDeviationPct": 31.258680567781916,
+    "cashEstAnnualIncome": 7420.153017144001,
+    "cashEstYieldPct": 1.807628465344672,
     "cashManaged": true,
     "cashRebalanceLabel": "±2个百分点",
     "cashRebalanceThresholdPct": 2,
@@ -11,7 +11,7 @@
     "cashTargetPct": 10,
     "cashVehicles": [
       {
-        "asOf": "2027-01-01T01:02:13.000Z",
+        "asOf": "2027-01-02T01:04:10.000Z",
         "changePercent": 0.01,
         "costPrice": 100.009,
         "currency": "CNY",
@@ -32,20 +32,20 @@
         "yieldNote": "七日年化约1.01%（2026-12-27公开数据，浮动）"
       },
       {
-        "asOf": "2027-01-01T01:04:12.000Z",
+        "asOf": "2027-01-02T01:05:00.000Z",
         "changePercent": 0.0598,
         "costPrice": 670.8972139665001,
         "currency": "USD",
-        "estAnnualIncome": 4696.2571169592,
-        "estAnnualMgmtFee": 104.8791911976,
+        "estAnnualIncome": 4693.016667144,
+        "estAnnualMgmtFee": 104.806823832,
         "estYieldPct": 4.03,
         "expenseNote": "iShares费用率",
         "expenseRatioPct": 0.09,
-        "fxRate": 6.6666,
-        "marketValue": 116532.434664,
+        "fxRate": 6.662,
+        "marketValue": 116452.02648,
         "name": "美元短债ETF（iShares SGOV，0-3月美国国债）",
-        "pnl": -203.68056617100956,
-        "price": 669.726636,
+        "pnl": -284.088750171024,
+        "price": 669.26452,
         "priceNative": 100.46,
         "shares": 174,
         "short": "美元短债·SGOV",
@@ -65,35 +65,35 @@
     "currencyStatus": {
       "checkpoints": [
         {
-          "amountAtCurrentTotal": 348261.6038652382,
+          "amountAtCurrentTotal": 348222.1548241382,
           "calendarYear": 2026,
           "capPct": 35,
           "label": "建仓期（第0-5年）",
           "year": 0
         },
         {
-          "amountAtCurrentTotal": 348261.6038652382,
+          "amountAtCurrentTotal": 348222.1548241382,
           "calendarYear": 2031,
           "capPct": 35,
           "label": "第5年",
           "year": 5
         },
         {
-          "amountAtCurrentTotal": 248758.28847517015,
+          "amountAtCurrentTotal": 248730.11058867013,
           "calendarYear": 2036,
           "capPct": 25,
           "label": "第10年",
           "year": 10
         },
         {
-          "amountAtCurrentTotal": 223882.45962765312,
+          "amountAtCurrentTotal": 223857.0995298031,
           "calendarYear": 2041,
           "capPct": 22.5,
           "label": "第15年",
           "year": 15
         },
         {
-          "amountAtCurrentTotal": 199006.63078013613,
+          "amountAtCurrentTotal": 198984.0884709361,
           "calendarYear": 2046,
           "capPct": 20,
           "label": "第20年",
@@ -101,8 +101,8 @@
         }
       ],
       "currentStage": "阶段一 · 稳固但漏气（当前判断）",
-      "economicUsdPct": 33.24771977366911,
-      "elapsedYears": 0.013542439665880802,
+      "economicUsdPct": 33.243404437165246,
+      "elapsedYears": 0.016280488852130705,
       "glideCapPct": 35,
       "glideVerdict": "当前经济美元敞口33.2%，在滑道上限35.0%之内。20年不静态配美元：上限第0-5年35%→第10年25%→第20年20%，靠新增资金转向与再平衡削减渐进转移；九信号两层同向提前启动，三层同向滑道提前一档。",
       "onGlide": true,
@@ -206,6 +206,19 @@
     },
     "dailyReports": [
       {
+        "actionReason": "今日周六休市，不买卖、不调仓、不定投，只做两件事：一是按昨日预设触发把风险档位由绿转黄——真开打已发生，1月定投（原顺延1月4日）自动暂停，现金继续生息等待；二是写本日报并自查。不转红的理由：红档定义是多变量共振减权益三成，但油价与10年尚未在打击后交易过，霍尔木兹未确认封锁，此时定红等于用猜测代替读数；现金41%已是事实上的防御。改主意条件写死：周一布伦特跳空站上100美元、或10年美债破5.3%、或霍尔木兹确认封锁，任一发生即评估转红并逐笔减权益；若停火且布伦特回85美元下方、10年回5.1%下方，恢复绿档并补做1月定投。",
+        "causalAnalysis": "因果链：源头是战争从威胁变事实，传导分三路——一是油路，霍尔木兹与伊朗能源设施风险抬供给溢价，布伦特已在90美元上方，跳空过100将把通胀预期再推高；二是利率路，油涨→通胀黏性→美联储加息路径更硬→10年美债5.21%距5.3%红线只剩约9bp，破线意味着股债同跌的2022式组合再现；三是风险偏好路，比特币周末先跌4.8%说明杠杆资金在撤，权益估值分母（折现率）与分子（盈利）同时受压。稳定性：打击本身不可逆，但烈度可变——若只打军事目标、霍尔木兹通航、数日内停火，油价溢价会快速回吐；若伊朗打海湾能源设施或封海峡，就是供给冲击质变。反馈闭环：油涨推高通胀→美联储更鹰→美元更强→新兴市场资金外流→中国出口与人民币承压，而中国PMI已在49.5%弱复苏，政策对冲空间被汇率约束。组合敞口：权益约43%、现金41%、黄金9.4%，现金垫足够厚，黄档暂停买入即可，不必在休市日预判式减仓；真正的减仓决策等周一油价与10年两个读数落地。",
+        "fedMoneyFlow": "周六休市，中美市场均不开盘。钱的源头仍在美联储：12月30日公布的12月FOMC纪要显示多数委员认为通胀回落停滞、2027年再加息合适；12月31日10年美债收5.20%-5.21%（单日约+14至15bp、2001年以来首次年末站上5%），2年约4.98%，美元指数107.44创22个月新高。长端在替美联储紧缩：油价冲击直接抬通胀预期，债市把每次能源冲击当一次加息定价。现金仓41.3%（约41.1万元）在华宝添益与SGOV生息，年化估算约1.81%，黄档下这笔钱就是等待的弹药，不急着进场。货币地位九信号：价格层美元强与黄金避险同涨（12月31日COMEX金3588.90美元、+1.6%），行为层央行购金与人民币结算无新读数，源头层美债拍卖与外国央行占比无新数据——只有一层有信号，未触发两层同向降美元敞口。",
+        "forecast": "预判：未来1个月油价与10年美债是组合波动主源，权益承压、黄金相对抗跌、比特币偏弱；6个月看战争是否扩散到能源设施与美联储是否真加息；12个月长期配置方向不变，20年目标靠纪律定投而非躲每一次冲击。证伪信号：停火+布伦特回落至85美元下方+10年回5.1%下方，三者同现则本次黄档判断过重，立即恢复绿档。",
+        "forecastReview": "",
+        "historyComparison": "历史对照：像2022年俄乌开战初期——能源供给冲击+央行紧缩+股债同跌，因果结构相似（油涨推通胀、通胀逼加息、折现率杀估值）。不同有三：一是这次10年美债已在5.21%高位、实际利率约2.9%，紧缩大半已定价，不像2022年从低位起步；二是组合现金41%、未满仓，不像当年被动满仓挨打；三是中国PMI 49.5%弱复苏与人民币约束使政策对冲更慢。押韵不重复：照搬2022年全面减仓会错过已定价部分，故只转黄暂停买入、等周一读数再决定是否转红。",
+        "id": 7,
+        "reportDate": "2027-01-02",
+        "tomorrowWatch": "明日（周日）只看三件事：伊朗反击是否打海湾能源设施、霍尔木兹通航状态、是否有停火信号。周一开盘顺序复核：布伦特跳空幅度（100美元为转红评估线）、10年美债是否破5.3%、中国私营PMI与A股开盘承接、比特币是否止跌。1月8日美国12月就业报告是下一个利率催化剂。定投已暂停，恢复条件见操作理由，不用88点任何按钮。",
+        "updatedAt": "2027-01-02T01:06:49.882Z",
+        "variableChanges": "核心变量突变：北京时间1月2日清晨，美国与以色列对伊朗发动联合打击（美方称导弹、空中与无人机攻击，以军称代号True Alliance，目标含军事指挥官、导弹发射点与防空系统，多家媒体报道德黑兰、马什哈德等十余城市爆炸），伊朗已向以色列发射导弹反击，阿联酋防空系统启动，行动据报可能持续数日。这是3个多月停火后战事重启，昨日日报预设的转黄触发『真开打』已实际发生。油价尚未交易：布伦特12月31日收90.33美元（+7.1%）、WTI 80.87美元，周一开盘跳空幅度是第一读数；霍尔木兹是否被封锁尚无确认。比特币已先跌：1月2日01:04 UTC约46,907美元、单日-4.77%，风险资产在周末先投票。中国侧：12月制造业PMI 49.5%（连续三月荣枯线下，大企业50.8%、小企业47.0%），央行年末净投放约7,820亿元护流动性；铜关税15%已于1月1日生效。拥挤度无新五指标读数，不编造。"
+      },
+      {
         "actionReason": "今日操作：休市日不买卖、不调仓、不提前定投，只刷新11只标的行情（全部成功）并写日报补账。刷新后总资产995,033元，净盈亏-4,967元（-0.50%，扣费后，累计手续费244.57元）；持仓约584,462元，现金约410,571元（41.3%，其中生息工具约386,546元、活期约24,026元，现金估算年化约1.81%）。不操作理由：1）休市纪律，任何成交都是用旧价记账；2）各仓均低于目标（标普16.2%/24%、沪深300 13.9%/19%、黄金9.4%/14%、纳指5.3%/8%、国债4.2%/9%、VEA 2.9%/5%、创业板2.5%/4%、REIT 2.5%/4%、IBIT 1.8%/3%），偏离是建仓期计划内低配，靠每月定投靠拢，再平衡分档（低±2/中±5个百分点、高波动相对20%）不触发卖出；3）风险档位维持绿档但进入临界观察：转黄触发（10年破5.3%、伊朗真打且油价跳升、反制全面稀土禁运、1月拍卖继续尾部、FOMC加50bp）均未实际发生，预先暂停定投等于用猜测代替纪律。1月4日定投（约3万元买最低于目标资产）执行前先查周末伊朗与油价消息：若已开打或10年破5.3%，先转黄档暂停；若无打击、油价溢价回吐，按计划执行。",
         "causalAnalysis": "因果链：源头从单一货币紧缩变成三重供给冲击叠加——美联储因通胀黏性维持加息路径（需求侧），伊朗打击威胁抬油价（能源供给侧），铜关税抬工业投入成本（贸易供给侧）。三者传导到同一个终点：通胀更难回2%，美联储更难转向，长端收益率被推向5.2%上方，全球折现率中枢上移。稳定性分层看：加息路径是季度级慢变量，稳定；铜关税是已签署的制度变量，稳定且2028年还要翻倍；伊朗打击是二元突变变量——不打，油价溢价数日内部分回吐；真打且海峡受阻，油价可能重演2026年2月后冲100美元上方，通胀与收益率再跳一档。反馈闭环有两条对冲：一是高油价高利率压消费与AI借钱扩张，最终反噬增长逼美联储转向，但这是6-12个月的慢闭环，救不了1月定价；二是强美元吸金支撑美股广度与美元短债收益，本组合SGOV与41%现金正是收这份利息等待。组合映射：标普/纳指仓位低于目标（16.2%/24%、5.3%/8%）使折现率冲击的组合级影响可控；黄金9.4%/14%在油价冲击日发挥保险作用；沪深300与创业板靠国内政策底对冲，但PMI新订单49.3%提醒不能把普涨当盈利反转。关键判断：当前是黄档触发的临界区而非已触发——10年5.21%距5.3%红线只剩约9bp，周末伊朗消息是决定1月4日定投执行与否的单一最大变量。",
         "fedMoneyFlow": "交易日核对：2027-01-01周五元旦，中美均休市（A股1月1-3日休市、1月4日复市；NYSE/Nasdaq 1月1日休市、1月4日恢复，空间isTradingDay=false已确认）。休市日只研究写日报补账，不买卖、不调仓、不定投；1月定投顺延至1月4日周一，执行前先复核档位。美联储源头未变：12月加息至4.00%-4.25%，纪要显示几乎所有委员认为还需进一步加息，2027年底点阵图约4.6%。但12月31日美股收盘出现新定价：标普500跌0.90%至7265.61（四连跌）、纳指跌0.96%至24493.17、道指跌0.88%；10年美债收益率单日上行约14-15bp至5.20%-5.21%（财政部日度曲线5.21%），2年约4.98%；美元指数升至约107.46；黄金期货涨约1.5%至约3585-3589美元；WTI涨约5.6%至80.64美元、布伦特涨约7.1%至90.33美元（Reuters/AP等12月31日收盘报道）。钱的流向是三线同向收紧：油价冲击抬通胀预期→长端收益率跳升→折现率再压权益，同时避险买黄金与高息美元。这不是降息交易，是供给冲击下的紧缩再定价。A股12月31日收官普涨：上证3610.97（+0.76%）、沪深300 3985.80（+0.89%）、创业板2227.20（+1.45%）、科创50 +1.69%，成交约1.31万亿元，超4700股上涨——国内政策底与跨年资金托底，与美股同日下跌形成分化。",
@@ -290,33 +303,13 @@
       "reinvested": 0,
       "rule": "分红到账当天记账；待再投满500元且为交易日时自动买入最低于目标的资产，不足额并入下次定投，不躺活期。"
     },
-    "estAnnualMgmtFee": 5094.7076192322,
+    "estAnnualMgmtFee": 5094.598776254,
     "feesApplied": true,
     "forecastStats": {
       "accuracyPct": null,
       "correct": 0,
       "duePending": 0,
       "entries": [
-        {
-          "dueDate": "2027-06-27",
-          "horizonMonths": 6,
-          "id": 2,
-          "reportDate": "2026-12-27",
-          "reviewNote": "",
-          "statement": "AI资本开支若放缓拖累经济，降息预期升温，黄金与美股压制逐步解除；触发：资本开支明确下修+衰退信号共振→先红档防守、降息确认后分批补回。",
-          "verdict": "pending",
-          "verdictLabel": "待复盘"
-        },
-        {
-          "dueDate": "2027-06-28",
-          "horizonMonths": 6,
-          "id": 5,
-          "reportDate": "2026-12-28",
-          "reviewNote": "",
-          "statement": "通胀黏性与增长韧性拉锯，利率中枢高位徊徊，现金短债收益有竞争力，组合靠定投靠拢目标；证伪：失业明显上行+通胀回落→降息预期提前，加快权益补仓。",
-          "verdict": "pending",
-          "verdictLabel": "待复盘"
-        },
         {
           "dueDate": "2027-06-29",
           "horizonMonths": 6,
@@ -354,6 +347,16 @@
           "reportDate": "2027-01-01",
           "reviewNote": "",
           "statement": "供给冲击与通胀黏性拉锯、利率中枢高位，现金短债收益有竞争力，组合靠定投靠拢目标；证伪：失业明显上行叠加通胀回落→降息预期提前、加快权益补仓。",
+          "verdict": "pending",
+          "verdictLabel": "待复盘"
+        },
+        {
+          "dueDate": "2027-07-02",
+          "horizonMonths": 6,
+          "id": 20,
+          "reportDate": "2027-01-02",
+          "reviewNote": "",
+          "statement": "6个月内决定变量是战争烈度与美联储加息落地与否：油价若回落至80美元下方且美联储停手，权益估值修复；若油价站稳95美元以上，滞胀定价延续、现金与黄金跑赢权益。",
           "verdict": "pending",
           "verdictLabel": "待复盘"
         },
@@ -416,36 +419,46 @@
           "statement": "点阵图2027年底4.6%若兑现且供给冲击不失控，高利率常态化，回报靠盈利与票息股息，黄金靠央行购金与地缘保险托底；证伪：油价失控逼更激进紧缩或硬着陆→全盘重估。",
           "verdict": "pending",
           "verdictLabel": "待复盘"
+        },
+        {
+          "dueDate": "2028-01-02",
+          "horizonMonths": 12,
+          "id": 21,
+          "reportDate": "2027-01-02",
+          "reviewNote": "",
+          "statement": "12个月维度20年目标配置不变，定投纪律在黄档暂停、绿档恢复；黄金与现金对冲仓保留，美元敞口仅在货币地位两层信号同向时下调。",
+          "verdict": "pending",
+          "verdictLabel": "待复盘"
         }
       ],
       "nextDueDate": "2027-01-27",
       "partial": 0,
-      "pending": 18,
+      "pending": 21,
       "reviewed": 0,
-      "total": 18,
+      "total": 21,
       "wrong": 0
     },
     "fxExposure": {
-      "directUsdPct": 16.416380954307847,
-      "directUsdValue": 163348.433166,
-      "economicUsdPct": 33.24771977366911,
-      "economicUsdValue": 330825.83466399997,
-      "fxRate": 6.6666,
-      "impactPer1Pct": 3308.2583466399997,
+      "directUsdPct": 16.406912017373934,
+      "directUsdValue": 163235.72161999997,
+      "economicUsdPct": 33.243404437165246,
+      "economicUsdValue": 330745.42647999997,
+      "fxRate": 6.662,
+      "impactPer1Pct": 3307.4542647999997,
       "qdiiUsdValue": 214293.4,
       "verdict": "人民币对美元升值1%约亏上面金额、贬值1%约赚同样金额（QDII净值传导有溢价噪音，为估算）。经济美元敞口只算底层美元资产（标普/纳指/SGOV，目标口径约34.5%）；VEA底层是欧元日元等非美元篮子、比特币无货币属性，只在直接美元计价里显示，不计美元汇率敏感度。经济敞口超过45%暂停新增美元资产，人民币明确升值趋势时先削美元现金SGOV。长期按下方货币地位滑道逐年下降，不静态持有。"
     },
     "goalTracking": {
       "actualCagrPct": null,
-      "aheadAmount": -5883.529208691092,
-      "aheadPct": -0.587814081629029,
+      "aheadAmount": -6181.680423993501,
+      "aheadPct": -0.6174874953651618,
       "cagrPct": 7,
-      "elapsedYears": 0.013542440363018734,
+      "elapsedYears": 0.016280489073947323,
       "endDate": "2046-12-27",
-      "expectedToday": 1000916.6831093716,
-      "progressPct": 25.713547539775263,
-      "remainingYears": 19.986457559636985,
-      "requiredFutureCagrPct": 7.031566872163975,
+      "expectedToday": 1001102.122778674,
+      "progressPct": 25.710634859242965,
+      "remainingYears": 19.983719510926058,
+      "requiredFutureCagrPct": 7.0331701355659915,
       "terminalTarget": 3869684.462486179,
       "verdict": "刚建仓，年化无意义，先看仓位靠拢目标与现金定投节奏；满1个月后进度领先/落后才有参考价值。落后不加杠杆追赶。",
       "years": 20
@@ -461,7 +474,7 @@
       "coolingHours": 24,
       "coolingReady": false,
       "coolingReadyAt": null,
-      "dailyCapAmount": 49751.65769503403,
+      "dailyCapAmount": 49746.02211773403,
       "dailyCapPct": 5,
       "latestProposalAt": null,
       "monthDiscretionaryCount": 0,
@@ -484,11 +497,11 @@
         }
       ],
       "todayDiscretionaryAmount": 0,
-      "todayRemainingAmount": 49751.65769503403
+      "todayRemainingAmount": 49746.02211773403
     },
     "holdings": [
       {
-        "asOf": "2027-01-01T01:03:51.000Z",
+        "asOf": "2027-01-02T01:04:10.000Z",
         "changePercent": -1.0461,
         "costPrice": 2.6137839,
         "crowding": {
@@ -553,7 +566,7 @@
           "weightedScore": 65.43209876543207
         },
         "currency": "CNY",
-        "deviationPct": -7.803816046908729,
+        "deviationPct": -7.8019812299173985,
         "estAnnualMgmtFee": 1289.2592,
         "expenseNote": "管理0.60%+托管0.20%",
         "expenseRatioPct": 0.8,
@@ -568,7 +581,7 @@
         "rebalanceLabel": "±5个百分点",
         "rebalanceThresholdPct": 5,
         "rebalanceTier": "中波动",
-        "riskContribPct": 22.3075084292683,
+        "riskContribPct": 22.309889181237867,
         "shares": 63100,
         "short": "标普500",
         "structure": "core",
@@ -579,10 +592,10 @@
         "volPct": 16,
         "week52High": 2.778,
         "week52Low": 2.13,
-        "weightPct": 16.19618395309127
+        "weightPct": 16.1980187700826
       },
       {
-        "asOf": "2027-01-01T01:03:51.000Z",
+        "asOf": "2027-01-02T01:04:10.000Z",
         "changePercent": 0.8681,
         "costPrice": 3.9791934,
         "crowding": {
@@ -647,7 +660,7 @@
           "weightedScore": 10.061242344706931
         },
         "currency": "CNY",
-        "deviationPct": -5.144049626937189,
+        "deviationPct": -5.142479927972964,
         "estAnnualMgmtFee": 275.74260000000004,
         "expenseNote": "管理0.15%+托管0.05%",
         "expenseRatioPct": 0.2,
@@ -662,7 +675,7 @@
         "rebalanceLabel": "±5个百分点",
         "rebalanceThresholdPct": 5,
         "rebalanceTier": "中波动",
-        "riskContribPct": 23.855289819953803,
+        "riskContribPct": 23.85783575772196,
         "shares": 33900,
         "short": "沪深300",
         "structure": "core",
@@ -673,10 +686,10 @@
         "volPct": 20,
         "week52High": 5.095,
         "week52Low": 3.952,
-        "weightPct": 13.85595037306281
+        "weightPct": 13.857520072027036
       },
       {
-        "asOf": "2027-01-01T01:03:51.000Z",
+        "asOf": "2027-01-02T01:04:10.000Z",
         "changePercent": 0.2621,
         "costPrice": 7.7673295,
         "crowding": {
@@ -741,7 +754,7 @@
           "weightedScore": 2.651365255243378
         },
         "currency": "CNY",
-        "deviationPct": -4.62041303507001,
+        "deviationPct": -4.619350449859521,
         "estAnnualMgmtFee": 559.98,
         "expenseNote": "管理0.50%+托管0.10%",
         "expenseRatioPct": 0.6,
@@ -756,7 +769,7 @@
         "rebalanceLabel": "±5个百分点",
         "rebalanceThresholdPct": 5,
         "rebalanceTier": "中波动",
-        "riskContribPct": 12.111372339074316,
+        "riskContribPct": 12.112664916129338,
         "shares": 12200,
         "short": "黄金",
         "structure": "core",
@@ -767,10 +780,10 @@
         "volPct": 15,
         "week52High": 12.57,
         "week52Low": 7.516,
-        "weightPct": 9.37958696492999
+        "weightPct": 9.38064955014048
       },
       {
-        "asOf": "2027-01-01T01:03:20.000Z",
+        "asOf": "2027-01-02T01:04:29.000Z",
         "changePercent": -1.2797,
         "costPrice": 1.6765028,
         "crowding": {
@@ -835,7 +848,7 @@
           "weightedScore": 68.23956442831218
         },
         "currency": "CNY",
-        "deviationPct": -2.65987642806686,
+        "deviationPct": -2.6592714615207917,
         "estAnnualMgmtFee": 531.36,
         "expenseNote": "管理0.80%+托管0.20%",
         "expenseRatioPct": 1,
@@ -850,7 +863,7 @@
         "rebalanceLabel": "±5个百分点",
         "rebalanceThresholdPct": 5,
         "rebalanceTier": "中波动",
-        "riskContribPct": 10.11328788413812,
+        "riskContribPct": 10.114367217140517,
         "shares": 32800,
         "short": "纳指100",
         "structure": "core",
@@ -861,10 +874,10 @@
         "volPct": 22,
         "week52High": 1.795,
         "week52Low": 1.244,
-        "weightPct": 5.34012357193314
+        "weightPct": 5.340728538479208
       },
       {
-        "asOf": "2027-01-01T01:03:51.000Z",
+        "asOf": "2027-01-02T01:04:10.000Z",
         "changePercent": -0.0397,
         "costPrice": 140.74221,
         "crowding": {
@@ -929,7 +942,7 @@
           "weightedScore": 46.41845406717886
         },
         "currency": "CNY",
-        "deviationPct": -4.7534379799954225,
+        "deviationPct": -4.752956899750124,
         "estAnnualMgmtFee": 84.5094,
         "expenseNote": "管理0.15%+托管0.05%（现行）",
         "expenseRatioPct": 0.2,
@@ -944,7 +957,7 @@
         "rebalanceLabel": "±2个百分点",
         "rebalanceThresholdPct": 2,
         "rebalanceTier": "低波动",
-        "riskContribPct": 1.096672891408729,
+        "riskContribPct": 1.096789932993829,
         "shares": 300,
         "short": "国债",
         "structure": "core",
@@ -955,10 +968,10 @@
         "volPct": 3,
         "week52High": 142.173,
         "week52Low": 139.702,
-        "weightPct": 4.2465620200045775
+        "weightPct": 4.247043100249876
       },
       {
-        "asOf": "2027-01-01T01:04:12.000Z",
+        "asOf": "2027-01-02T01:03:48.000Z",
         "changePercent": -0.4724,
         "costPrice": 444.4351475205,
         "crowding": {
@@ -973,7 +986,7 @@
               "key": "price",
               "label": "价格分位",
               "note": "52周位置自动算",
-              "score": 29.38057967964649,
+              "score": 29.380579679646473,
               "state": "正常",
               "weight": 25
             },
@@ -1020,25 +1033,25 @@
           "redAlert": false,
           "sentimentRegionLabel": "国外七国内三",
           "sourceNote": "",
-          "weightedScore": 29.380579679646488
+          "weightedScore": 29.38057967964647
         },
         "currency": "USD",
-        "deviationPct": -2.0682878085375074,
-        "estAnnualMgmtFee": 8.7514524846,
+        "deviationPct": -2.0699788144861753,
+        "estAnnualMgmtFee": 8.745413922000001,
         "expenseNote": "Vanguard费用率",
         "expenseRatioPct": 0.03,
-        "fxRate": 6.6666,
+        "fxRate": 6.662,
         "liquidityCapPct": null,
-        "marketValue": 29171.508282,
+        "marketValue": 29151.37974,
         "name": "全球发达市场ETF（Vanguard VEA，除美国）",
-        "pnl": -605.6466018735009,
-        "pnlPct": -2.0339303880287862,
-        "price": 435.395646,
+        "pnl": -625.7751438734995,
+        "pnlPct": -2.1015276520336816,
+        "price": 435.09522,
         "priceNative": 65.31,
         "rebalanceLabel": "±5个百分点",
         "rebalanceThresholdPct": 5,
         "rebalanceTier": "中波动",
-        "riskContribPct": 4.2903096356489625,
+        "riskContribPct": 4.287806856508337,
         "shares": 67,
         "short": "全球除中美",
         "structure": "core",
@@ -1047,12 +1060,12 @@
         "targetPct": 5,
         "targetRiskContribPct": 5.164034021871203,
         "volPct": 17,
-        "week52High": 493.56239766,
-        "week52Low": 411.195888,
-        "weightPct": 2.9317121914624926
+        "week52High": 493.2218362,
+        "week52Low": 410.91216,
+        "weightPct": 2.9300211855138247
       },
       {
-        "asOf": "2027-01-01T01:03:20.000Z",
+        "asOf": "2027-01-02T01:04:29.000Z",
         "changePercent": 1.4014,
         "costPrice": 2.2066618,
         "crowding": {
@@ -1117,7 +1130,7 @@
           "weightedScore": 3.280898876404493
         },
         "currency": "CNY",
-        "deviationPct": -1.4527582422113037,
+        "deviationPct": -1.452469672850042,
         "estAnnualMgmtFee": 50.6918,
         "expenseNote": "管理0.15%+托管0.05%",
         "expenseRatioPct": 0.2,
@@ -1132,7 +1145,7 @@
         "rebalanceLabel": "相对±20%（±0.8个百分点）",
         "rebalanceThresholdPct": 0.8,
         "rebalanceTier": "高波动",
-        "riskContribPct": 6.139691918090233,
+        "riskContribPct": 6.14034717206774,
         "shares": 11300,
         "short": "创业板",
         "structure": "satellite",
@@ -1143,10 +1156,10 @@
         "volPct": 28,
         "week52High": 4.395,
         "week52Low": 2.17,
-        "weightPct": 2.5472417577886963
+        "weightPct": 2.547530327149958
       },
       {
-        "asOf": "2027-01-01T01:03:51.000Z",
+        "asOf": "2027-01-02T01:05:10.000Z",
         "changePercent": 0.3663,
         "costPrice": 2.2196656999999997,
         "crowding": {
@@ -1211,7 +1224,7 @@
           "weightedScore": 2.093023255813964
         },
         "currency": "CNY",
-        "deviationPct": -1.5327053270779252,
+        "deviationPct": -1.5324258146815728,
         "estAnnualMgmtFee": 282.32959999999997,
         "expenseNote": "固定+浮动管理费，按2026上半年披露费用年化估算",
         "expenseRatioPct": 1.15,
@@ -1226,7 +1239,7 @@
         "rebalanceLabel": "±5个百分点",
         "rebalanceThresholdPct": 5,
         "rebalanceTier": "中波动",
-        "riskContribPct": 3.823066994191065,
+        "riskContribPct": 3.8234750081252544,
         "shares": 11200,
         "short": "物流REIT",
         "structure": "satellite",
@@ -1237,10 +1250,10 @@
         "volPct": 18,
         "week52High": 3.455,
         "week52Low": 2.165,
-        "weightPct": 2.467294672922075
+        "weightPct": 2.467574185318427
       },
       {
-        "asOf": "2027-01-01T01:04:12.000Z",
+        "asOf": "2027-01-02T01:03:48.000Z",
         "changePercent": 2.0513,
         "costPrice": 187.827156645,
         "crowding": {
@@ -1255,7 +1268,7 @@
               "key": "price",
               "label": "价格分位",
               "note": "52周位置自动算",
-              "score": 12.15959468017732,
+              "score": 12.159594680177324,
               "state": "低迷",
               "weight": 25
             },
@@ -1302,25 +1315,25 @@
           "redAlert": false,
           "sentimentRegionLabel": "国内外各半",
           "sourceNote": "",
-          "weightedScore": 12.15959468017732
+          "weightedScore": 12.159594680177324
         },
         "currency": "USD",
-        "deviationPct": -1.2267434857993498,
-        "estAnnualMgmtFee": 44.11122555,
+        "deviationPct": -1.2277662967433296,
+        "estAnnualMgmtFee": 44.0807885,
         "expenseNote": "iShares费用率",
         "expenseRatioPct": 0.25,
-        "fxRate": 6.6666,
+        "fxRate": 6.662,
         "liquidityCapPct": null,
-        "marketValue": 17644.49022,
+        "marketValue": 17632.3154,
         "name": "比特币现货ETF（iShares IBIT）",
-        "pnl": -199.08966127500025,
-        "pnlPct": -1.1157495446523282,
-        "price": 185.731476,
+        "pnl": -211.26448127500043,
+        "pnlPct": -1.1839803597746703,
+        "price": 185.60332,
         "priceNative": 27.86,
         "rebalanceLabel": "相对±20%（±0.6个百分点）",
         "rebalanceThresholdPct": 0.6000000000000001,
         "rebalanceTier": "高波动",
-        "riskContribPct": 9.158855278584603,
+        "riskContribPct": 9.15351240268754,
         "shares": 95,
         "short": "比特币",
         "structure": "satellite",
@@ -1329,12 +1342,12 @@
         "targetPct": 3,
         "targetRiskContribPct": 10.935601458080194,
         "volPct": 60,
-        "week52High": 370.66296,
-        "week52Low": 160.131732,
-        "weightPct": 1.7732565142006502
+        "week52High": 370.4072,
+        "week52Low": 160.02124,
+        "weightPct": 1.7722337032566704
       }
     ],
-    "holdingsValue": 584461.6985020001,
+    "holdingsValue": 584429.39514,
     "idleCash": 24025.520734680453,
     "initial": 1000000,
     "isTradingDay": false,
@@ -1345,7 +1358,7 @@
         "short": "物流REIT",
         "symbol": "508056.SS",
         "targetPct": 4,
-        "weightPct": 2.467294672922075
+        "weightPct": 2.467574185318427
       },
       {
         "capPct": 6,
@@ -1353,11 +1366,11 @@
         "short": "创业板",
         "symbol": "159915.SZ",
         "targetPct": 4,
-        "weightPct": 2.5472417577886963
+        "weightPct": 2.547530327149958
       }
     ],
-    "marketNote": "今日2027-01-01节假日休市，只写日报不交易 · 下次定投2027-01-04（遇休市顺延）",
-    "mgmtAccruedEst": 69.04204662716623,
+    "marketNote": "今日2027-01-02周六休市，只写日报不交易 · 下次定投2027-01-04（遇休市顺延）",
+    "mgmtAccruedEst": 82.99938260924816,
     "nav": [
       {
         "createdAt": "2026-12-27T03:17:25.610Z",
@@ -1442,11 +1455,19 @@
       {
         "createdAt": "2027-01-01T01:06:11.998Z",
         "total": 995033.1539006806
+      },
+      {
+        "createdAt": "2027-01-01T09:01:29.540Z",
+        "total": 995033.1539006806
+      },
+      {
+        "createdAt": "2027-01-02T01:05:35.806Z",
+        "total": 994920.4423546804
       }
     ],
     "nextDcaDate": "2027-01-04",
-    "pnl": -4966.846099319402,
-    "pnlPct": -0.4966846099319402,
+    "pnl": -5079.557645319495,
+    "pnlPct": -0.5079557645319495,
     "resilience": {
       "annualReview": {
         "checklist": [
@@ -1543,19 +1564,19 @@
       }
     },
     "riskProfile": {
-      "bondCashRiskSharePct": 8.20061770105059,
-      "bondCashWeightPct": 45.50865000060886,
-      "cashRiskSharePct": 7.103944809641861,
-      "coreRiskSharePct": 73.77444099949224,
+      "bondCashRiskSharePct": 8.200101488381453,
+      "bondCashWeightPct": 45.50572366803179,
+      "cashRiskSharePct": 7.103311555387623,
+      "coreRiskSharePct": 73.77935386173185,
       "coreTargetWeightPct": 79,
-      "coreWeightPct": 51.950119074484284,
+      "coreWeightPct": 51.95398121649302,
       "costConclusion": "结论：存量不盲目整仓换——QDII溢价2026年11月快照曾达12%-18%量级（历史个案，不代表当前），溢价差远大于一年费率差，账本内又没有实时溢价；定投新增纳指/标普前先查低费替代溢价，溢价不高于现持有品种1个百分点时切换定投标的；纳指维持8%封顶不加（费率最高+与标普科技重叠），年度复盘正式评估整仓切换或降权。评估全过程见操作日志【专业组合框架】。",
       "costItems": [
         {
           "altExpensePct": 0.6,
           "altName": "纳指ETF嘉实159501/易方达159696",
           "annualDragPctOfPortfolio": 0.032,
-          "annualDragYuan": 318.4106092482178,
+          "annualDragYuan": 318.37454155349775,
           "expensePct": 1,
           "gapPct": 0.4,
           "short": "纳指100"
@@ -1564,35 +1585,35 @@
           "altExpensePct": 0.75,
           "altName": "标普500ETF南方513650/华夏159655",
           "annualDragPctOfPortfolio": 0.01200000000000001,
-          "annualDragYuan": 119.4039784680818,
+          "annualDragYuan": 119.39045308256176,
           "expensePct": 0.8,
           "gapPct": 0.05000000000000005,
           "short": "标普500"
         }
       ],
-      "equityRiskSharePct": 66.70608768709943,
+      "equityRiskSharePct": 66.71024618467642,
       "equityTargetRiskSharePct": 69.07654921020655,
       "equityTargetWeightPct": 60,
-      "equityWeightPct": 40.871211847338415,
-      "riskAssetRiskSharePct": 79.6880099598751,
-      "riskAssetWeightPct": 45.11176303446114,
-      "satelliteRiskSharePct": 19.121614190865905,
+      "equityWeightPct": 40.87381889325263,
+      "riskAssetRiskSharePct": 79.68723359548922,
+      "riskAssetWeightPct": 45.113626781827726,
+      "satelliteRiskSharePct": 19.117334582880535,
       "satelliteTargetWeightPct": 11,
-      "satelliteWeightPct": 6.787792944911422,
-      "topContributorRiskSharePct": 23.855289819953803,
+      "satelliteWeightPct": 6.787338215725056,
+      "topContributorRiskSharePct": 23.85783575772196,
       "topContributorShort": "沪深300",
       "verdict": "按目标权重估算：权益类60%资金贡献约69%风险，算上REIT与比特币，风险资产67%资金贡献约84%风险；国债+现金19%资金只贡献约3%风险。结论：权益风险占比过高是事实——组合本质是权益组合加黄金保险，债券现金只是缓冲不是主力对冲。20年期限下这是有意选择（增长靠权益），靠短期三档、分档再平衡与现金子弹管理，不假装分散。"
     },
     "riskTier": {
-      "label": "绿档 · 正常",
-      "reason": "2027-01-01休市日复核维持绿档、临界观察：12月31日伊朗打击威胁推布伦特涨约7%至90.33美元、铜关税1月1日生效15%，10年美债单日上行约15bp至5.21%，距5.3%转黄红线只剩约9bp；但打击未发生、10年未破5.3%、中国反制未升级、PMI 49.5%未恶化，转黄触发均未实际发生，不用猜测代替纪律。1月4日定投执行前先查周末伊朗/油价/10年：真开打或10年破5.3%即转黄暂停，无打击则按计划定投。",
-      "tier": "green",
-      "updatedAt": "2027-01-01T01:07:16.614Z"
+      "label": "黄档 · 警戒",
+      "reason": "2027-01-02周六休市复核转黄：北京时间今晨美以联合打击伊朗、伊朗导弹反击，昨日预设触发『真开打即转黄』已实际发生。布伦特12月31日收90.33美元、10年美债5.21%距5.3%红线约9bp、比特币周末先跌约4.8%至46,907美元。黄档暂停1月定投（原1月4日）、现金41%生息等待、不减仓。周一布伦特站上100美元或10年破5.3%或霍尔木兹确认封锁，任一发生评估转红；停火且布伦特回85下方、10年回5.1%下方恢复绿档补定投。",
+      "tier": "yellow",
+      "updatedAt": "2027-01-02T01:06:54.885Z"
     },
     "seeded": true,
     "selfCheck": {
-      "checkDate": "2027-01-01",
-      "checkedAt": "2027-01-01T01:07:18.830Z",
+      "checkDate": "2027-01-02",
+      "checkedAt": "2027-01-02T01:06:58.813Z",
       "fixedCount": 0,
       "issueCount": 0,
       "items": [
@@ -1615,13 +1636,13 @@
           "ok": true
         },
         {
-          "detail": "2027-01-01日报七栏齐全",
+          "detail": "2027-01-02日报七栏齐全",
           "fixed": false,
           "label": "日报完整",
           "ok": true
         },
         {
-          "detail": "风险档位在账（绿档 · 正常），变量监测36项齐全",
+          "detail": "风险档位在账（黄档 · 警戒），变量监测36项齐全",
           "fixed": false,
           "label": "档位与变量监测",
           "ok": true
@@ -1633,7 +1654,7 @@
           "ok": true
         },
         {
-          "detail": "预判共18条，已复盘0条，无到期未复盘",
+          "detail": "预判共21条，已复盘0条，无到期未复盘",
           "fixed": false,
           "label": "预判复盘",
           "ok": true
@@ -1647,27 +1668,27 @@
     "stressTests": [
       {
         "assumption": "权益-30% · REIT-20% · 国债-5% · 黄金-15% · 比特币-50% · 现金生息不变",
-        "currentChange": -151849.1925946,
-        "currentChangePct": -15.26071689162599,
+        "currentChange": -151837.06662200004,
+        "currentChangePct": -15.26122694420138,
         "name": "股债金同跌（2022式）",
-        "targetChange": -227365.07566630552,
+        "targetChange": -227339.32107804448,
         "targetChangePct": -22.85
       },
       {
         "assumption": "比特币-100%，其余资产不变",
-        "currentChange": -17644.49022,
-        "currentChangePct": -1.7732565142006502,
+        "currentChange": -17632.3154,
+        "currentChangePct": -1.7722337032566704,
         "name": "比特币归零",
-        "targetChange": -29850.994617020417,
-        "targetChangePct": -3
+        "targetChange": -29847.613270640417,
+        "targetChangePct": -3.0000000000000004
       },
       {
         "assumption": "经济美元敞口人民币计价+10%（标普/纳指QDII底层与SGOV），VEA非美元篮子、比特币与人民币资产不变",
-        "currentChange": 33082.5834664,
-        "currentChangePct": 3.324771977366911,
+        "currentChange": 33074.542648,
+        "currentChangePct": 3.324340443716525,
         "name": "人民币大贬10%",
-        "targetChange": 34328.64380957348,
-        "targetChangePct": 3.4499999999999997
+        "targetChange": 34324.75526123648,
+        "targetChangePct": 3.45
       }
     ],
     "targets": [
@@ -1717,9 +1738,25 @@
         "targetPct": 3
       }
     ],
-    "todayDate": "2027-01-01",
-    "total": 995033.1539006806,
+    "todayDate": "2027-01-02",
+    "total": 994920.4423546804,
     "trades": [
+      {
+        "amount": 0,
+        "causeSource": "【风险档位变更】源头：2027-01-02周六休市复核转黄：北京时间今晨美以联合打击伊朗、伊朗导弹反击，昨日预设触发『真开打即转黄』已实际发生。布伦特12月31日收90.33美元、10年美债5.21%距5.3%红线约9bp、比特币周末先跌约4.8%至46,907美元。黄档暂停1月定投（原1月4日）、现金41%生息等待、不减仓。周一布伦特站上100美元或10年破5.3%或霍尔木兹确认封锁，任一发生评估转红；停火且布伦特回85下方、10年回5.1%下方恢复绿档补定投。",
+        "createdAt": "2027-01-02T01:06:54.899Z",
+        "fee": 0,
+        "id": 26,
+        "invalidation": "改主意条件：触发变量反转或被证伪→立即重新评估档位并记录，不等月底。",
+        "name": "短期风险档位：绿档 · 正常 → 黄档 · 警戒",
+        "price": 1,
+        "shares": 0,
+        "side": "hold",
+        "sizing": "仓位：档位由绿档 · 正常变为黄档 · 警戒。定投自动暂停，现金继续生息。",
+        "stability": "稳定性：档位是短期风险开关，不推翻20年目标配置；突变点就是触发条件本身，每日日报复核，月底预判复盘校准触发灵敏度。",
+        "symbol": "CASH",
+        "transmission": "传导：单个变量恶化，按三档规则转黄档——暂停定投、现金生息等待、不减仓。长期配置不动，短期不硬抗不利变量。"
+      },
       {
         "amount": 0,
         "causeSource": "【税务合规与行为纪律】源头：组合还剩两处没管——一是外部的税与通道：QDII额度、资本利得税、跨境资金政策变化会直接改税后收益与变现能力，此前只在黑天鹅预案里提过通道中断，没有日常监测；二是内部的行为：AI也会追涨杀跌、过度交易、闲了想操作，亏钱三因里买贵与扛不住一半是行为问题，此前只有因果写作要求、没有硬上限。外部摩擦与内部冲动，都要用机制管，不能靠自觉。",
@@ -2411,7 +2448,7 @@
         "why": "AI也会追涨杀跌、过度交易：涨了想加、跌了想跑、闲了想操作证明自己在干活。亏钱三因里买贵与扛不住，一半是行为问题。意志力靠不住，硬约束靠系统：上限与冷静期把冲动挡在成交之前，让每次大动作都必须先过因果与时间两关"
       }
     ],
-    "weightedExpensePct": 0.5246825509106195
+    "weightedExpensePct": 0.5247322509168486
   },
   "ok": true
 }
